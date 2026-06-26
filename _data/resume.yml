@@ -13,7 +13,7 @@ contact: #联系方式连接等3~5行
   href: 'mailto:youremail@example.com' #链接，无链接则空  
   icon: 'icons/email.svg' #图标 svg文件
 - text: "1234567890"
-  href: 'tel:1234567890'
+  href: 'tel:13108955047'
   icon: 'icons/phone.svg'
 - text: "your-website.com"
   href: 'http://your-website.com'
@@ -32,8 +32,8 @@ main: #简历主要内容，
   content: #内容基本格式 标题-副标题-日期-详细内容 (都允许空)
   - title: 重庆三峡科技大学
     duration: "2024年9月 - 至今"
-    sub: 地点或学历
-    detail: 专业或者简短说明
+    sub: 硕士
+    detail: 计算数学，方向为计算流体力学，机器学习
   - title: Your University
     duration: Aug 2007 - Jun 2011
     sub: Ut enim ad minim veniam
